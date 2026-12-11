@@ -1,5 +1,5 @@
 /* Renk paleti ve temel kutu modeli */
-:root { --bg:#f1f5f9; --surface:#fff; --ink:#17283d; --muted:#41536a; --accent:#1e3a8a; --on-accent:#fff; --line:#64748b; --focus:#7c2d12; }
+:root { --bg:#f1f5f9; --surface:#fff; --ink:#17283d; --muted:#41536a; --accent: #115e59; --on-accent:#fff; --line:#64748b; --focus:#7c2d12; }
 * { box-sizing:border-box; }
 html { scroll-padding-top: 1rem; }
 body { margin:0; font: 16px/1.55 system-ui, sans-serif; background:var(--bg); color:var(--ink); }
